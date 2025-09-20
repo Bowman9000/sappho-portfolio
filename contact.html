@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sappho | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="greek-vase">
+                <path d="M50,10 L30,40 L35,40 L35,60 L30,60 L50,90 L70,60 L65,60 L65,40 L70,40 Z" fill="var(--accent-color)"/>
+                <path d="M35,40 L65,40 L65,35 L35,35 Z" fill="var(--light-color)"/>
+                <path d="M40,45 L40,55 L45,55 L45,45 Z" fill="var(--light-color)"/>
+                <path d="M55,45 L55,55 L60,55 L60,45 Z" fill="var(--light-color)"/>
+                <path d="M47.5,45 L47.5,55 L52.5,55 L52.5,45 Z" fill="var(--light-color)"/>
+            </svg>
+            <div class="logo-text">
+                <span>Σαπφώ</span>
+                <span>Sappho</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#poetry">Poetry & Fragments</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact Section -->
+        <section id="contact-form-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Connect with Me</h2>
+            <p>I am currently taking a long rest. Please send a message to my modern-day representatives, and they will ensure it is passed along to the Muses.</p>
+            <form action="#" method="post" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+                <div id="contact-message-box" class="message-box" role="alert" aria-live="polite"></div>
+            </form>
+        </section>
+        
+        <!-- Your Poetry Section -->
+        <section id="your-poetry" aria-labelledby="your-poetry-heading">
+            <h2 id="your-poetry-heading">Your Poetry</h2>
+            <p>Inspired by the Muses? Write your own poetry and share it with the world!</p>
+            <div class="form-group">
+                <label for="your-poem">Your Poem</label>
+                <textarea id="your-poem" name="your-poem" rows="8" required aria-required="true"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="friend-email">Friend's Email</label>
+                <input type="email" id="friend-email" name="friend-email" required aria-required="true">
+            </div>
+            <div class="button-group">
+                <button id="email-poem-btn">Send to a Friend</button>
+                <button id="send-to-ether-btn">Send to the Ether</button>
+            </div>
+            <p class="note">
+                Choosing to "Send to the Ether" will display a confirmation message for 15 seconds.
+            </p>
+            <div id="poem-message-box" class="message-box" role="alert" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Sappho Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- The Modal Pop-up -->
+    <div id="ether-modal" class="modal">
+        <div class="modal-content">
+            <h3>Your Poem has been Sent!</h3>
+            <p>It will live forever in the ether.</p>
+            <pre id="modal-poem-content"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
